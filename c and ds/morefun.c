@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main()
+{
+	int a,b;
+	fun();
+	scanf("%d%d%d",&a,&b);
+	printf("%d%d",a,b);
+	fun();
+	fun();
+	fun();
+	fun();
+	fun();
+}
+fun()
+
+{
+	printf("\n aditya");
+}
+	
